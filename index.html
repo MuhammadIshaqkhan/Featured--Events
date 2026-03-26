@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Finder</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">EventFinder</div>
+  <div class="menu-toggle" id="menuToggle">
+    ☰
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Discover Events Near You</h1>
+  <input type="text" id="searchBar" placeholder="Search events...">
+</section>
+
+<!-- Featured Events -->
+<section id="events" class="events-section">
+  <h2>Featured Events</h2>
+  <div id="eventContainer" class="event-container"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
